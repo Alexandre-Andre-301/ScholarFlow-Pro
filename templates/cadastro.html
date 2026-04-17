@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Cadastro | ScholarFlow Pro</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <style>
+        .signature-gradient {
+            background: linear-gradient(135deg, #494adb 0%, #6265f5 100%);
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .font-headline { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+
+<body class="bg-[#f8f9fb] text-[#2d3337] min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
+
+    <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-[#494adb]/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <main class="w-full max-w-[1000px] max-h-[95vh] grid grid-cols-1 md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-2xl relative z-10">
+        
+        <div class="hidden md:flex flex-col justify-between p-10 signature-gradient text-white">
+            <div>
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="material-symbols-outlined text-3xl">school</span>
+                    <span class="text-xl font-extrabold tracking-tight">ScholarFlow Pro</span>
+                </div>
+                <h1 class="text-3xl font-extrabold leading-tight mb-4">Transforme sua jornada acadêmica.</h1>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="flex gap-3 items-start bg-white/10 p-3 rounded-xl backdrop-blur-sm border border-white/10">
+                    <span class="material-symbols-outlined text-sm mt-1">verified</span>
+                    <p class="font-semibold text-xs">Dados Seguros e Criptografados</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-6 md:p-10 flex flex-col overflow-y-auto max-h-[95vh]">
+            <header class="mb-6">
+                <h2 class="text-2xl font-bold text-[#2d3337] mb-1">Criar conta</h2>
+                <p class="text-sm text-gray-500">Insira seus dados para começar.</p>
+            </header>
+
+            <div class="space-y-3">
+                <div class="space-y-1">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest ml-1">Nome Completo</label>
+                    <div class="relative group">
+                        <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl group-focus-within:text-[#494adb]">person</span>
+                        <input type="text" placeholder="Ex: Alexandre André" 
+                               class="nome w-full bg-gray-50 border border-gray-100 rounded-xl py-2.5 pl-11 pr-4 text-sm outline-none focus:ring-2 focus:ring-[#494adb]/20 focus:bg-white transition-all">
+                    </div>
+                </div>
+
+                <div class="space-y-1">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest ml-1">E-mail </label>
+                    <div class="relative group">
+                        <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl group-focus-within:text-[#494adb]">alternate_email</span>
+                        <input type="email" placeholder="nome@exemplo.com" 
+                               class="email w-full bg-gray-50 border border-gray-100 rounded-xl py-2.5 pl-11 pr-4 text-sm outline-none focus:ring-2 focus:ring-[#494adb]/20 focus:bg-white transition-all">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="space-y-1">
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest ml-1">Classe</label>
+                        <select class="class w-full bg-gray-50 border border-gray-100 rounded-xl py-2.5 px-3 text-sm outline-none focus:ring-2 focus:ring-[#494adb]/20 cursor-pointer">
+                            <option value="Ensino Secundario">Secundário</option>
+                            <option value="medio">Médio</option>
+                            <option value="universitario">Universitário</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest ml-1">Gênero</label>
+                        <select class="gender w-full bg-gray-50 border border-gray-100 rounded-xl py-2.5 px-3 text-sm outline-none focus:ring-2 focus:ring-[#494adb]/20 cursor-pointer">
+                            <option value="Masculino">Masculino</option>
+                            <option value="Feminino">Feminino</option>
+                            <option value="Personalizado">Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="space-y-1">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest ml-1">Senha</label>
+                    <div class="relative group">
+                        <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl group-focus-within:text-[#494adb]">lock</span>
+                        <input type="password" placeholder="••••••••" 
+                               class="senha w-full bg-gray-50 border border-gray-100 rounded-xl py-2.5 pl-11 pr-4 text-sm outline-none focus:ring-2 focus:ring-[#494adb]/20 focus:bg-white transition-all">
+                    </div>
+                </div>
+
+                <p class="resul text-xs text-red-500 font-medium min-h-[16px]"></p>
+
+                <button type="button" class="send w-full signature-gradient text-white font-bold py-3.5 rounded-xl text-md hover:scale-[1.01] active:scale-[0.99] transition-all shadow-lg shadow-indigo-100 flex items-center justify-center gap-2 mt-2">
+                    Cadastrar
+                    <span class="material-symbols-outlined text-lg">how_to_reg</span>
+                </button>
+            </div>
+
+            <footer class="mt-6 text-center">
+                <p class="text-gray-500 text-xs">
+                    Já possui uma conta? 
+                    <a class="text-[#494adb] font-bold hover:underline ml-1" href="{{url_for('login')}}">Entrar agora</a>
+                </p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="../static/js/cadastro.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ScholarFlow Pro | Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, .font-manrope { font-family: 'Manrope', sans-serif; }
+        .bg-primary { background-color: #494adb; }
+    </style>
+</head>
+<body class="bg-[#f8f9fb] text-[#2d3337]">
+
+    <aside class="h-screen w-64 fixed left-0 top-0 bg-white border-r border-gray-100 flex flex-col py-6 z-50">
+        <div class="px-6 mb-10">
+            <h1 class="text-xl font-bold text-[#494adb]">ScholarFlow Pro</h1>
+            <p class="text-[10px] uppercase tracking-wider font-semibold text-gray-400 mt-1">Academic Portfolio</p>
+        </div>
+        <nav class="flex-1 space-y-1">
+            <a href="/home" class="flex items-center gap-3 bg-indigo-50 text-[#494adb] rounded-full px-4 py-3 mx-2 transition-all">
+                <span class="material-symbols-outlined">dashboard</span>
+                <span class="text-sm font-bold">Dashboard</span>
+            </a>
+            <a href="/disciplinas" class="flex items-center gap-3 text-gray-600 px-4 py-3 mx-2 hover:bg-gray-50 rounded-lg transition-all">
+                <span class="material-symbols-outlined">menu_book</span>
+                <span class="text-sm font-medium">Disciplinas</span>
+            </a>
+            <a href="/configuracoes" class="flex items-center gap-3 text-gray-600 px-4 py-3 mx-2 hover:bg-gray-50 rounded-lg transition-all">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="text-sm font-medium">Configurações</span>
+            </a>
+        </nav>
+        <div class="mt-auto px-4">
+            <a href="/logout" class="flex items-center gap-3 text-red-500 px-4 py-3 mx-2 hover:bg-red-50 rounded-lg transition-all">
+                <span class="material-symbols-outlined">logout</span>
+                <span class="text-sm font-medium">Sair</span>
+            </a> 
+        </div>
+    </aside>
+
+    <header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-white/80 backdrop-blur-xl flex justify-between items-center px-8 border-b border-gray-100">
+        <div class="flex items-center bg-gray-100 rounded-lg px-4 py-2 w-80">
+            <span class="material-symbols-outlined text-gray-400 text-sm">search</span>
+            <input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-gray-400" placeholder="Pesquisar..." type="text"/>
+        </div>
+        <div class="flex items-center gap-4">
+             <span class="text-sm font-bold text-gray-700 nome "></span>
+             <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center text-[#494adb] font-bold text-xs pl"></div>
+        </div>
+    </header>
+
+    <main class="ml-64 pt-24 pb-12 px-10 min-h-screen root">
+        </main>
+
+    <script src="../static/js/home.js"></script>
+</body>
+</html>
